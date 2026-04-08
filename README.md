@@ -2,7 +2,7 @@
 
 > RAG over clinical notes with structured entity extraction.
 
-**Status:** Planned — Phase 4 of build plan
+**Status:** Planned: Phase 4 of build plan
 
 A demo project showing how to build domain-aware RAG for healthcare. Per-note chunking, metadata-filtered retrieval, and parallel structured extraction of medications, diagnoses, and vitals.
 
